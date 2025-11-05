@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Languages App</title>
+</head>
+<body>
+    <h1>Welcome to the Languages App</h1>
+    <p>This application helps you learn new languages!</p>
+    <p>Learn how to greet in multiple languages</p>
+
+    <input type="submit" value="Greet Me!" onclick="greetUser()">
+
+
+    <script>
+        function greetUser() {
+            const greetings = [
+               {'language': 'English', 'greeting': 'Hello!'},
+               {'language': 'Spanish', 'greeting': '¡Hola!'},
+               {'language': 'French', 'greeting': 'Bonjour!'},
+               {'language': 'German', 'greeting': 'Hallo!'},
+               {'language': 'Italian', 'greeting': 'Ciao!'},
+               {'language': 'Japanese', 'greeting': 'こんにちは (Konnichiwa)!'},
+               {'language': 'Chinese', 'greeting': '你好 (Nǐ hǎo)!'},
+               {'language': 'Russian', 'greeting': 'Здравствуйте (Zdravstvuyte)!'},
+               {'language': 'Arabic', 'greeting': 'مرحبا (Marhaban)!'},
+               {'language': 'Hindi', 'greeting': 'नमस्ते (Namaste)!'},
+               {'language': 'Chinese', 'greeting': '你好 (Nǐ hǎo)!'},
+               {'language': 'Malay', 'greeting': 'Selamat sejahtera!'}
+            ];
+
+            const randomIndex = Math.floor(Math.random() * greetings.length);
+            alert('To greet in ' + greetings[randomIndex].language + ', say: ' + greetings[randomIndex].greeting);
+        }
+    </script>
+    
+</body>
+</html>
